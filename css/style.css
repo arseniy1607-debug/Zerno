@@ -1,0 +1,47 @@
+/* Підключається після Bootstrap, тому перевизначає його змінні */
+:root {
+    --bs-body-color: var(--color-text);
+    --bs-body-bg: var(--color-background);
+    --bs-body-font-family: var(--font-main);
+    --bs-border-color: var(--color-line);
+    --bs-border-radius: 0;
+    --bs-primary: var(--color-accent);
+    --bs-primary-rgb: 181, 71, 42;
+    --bs-secondary-rgb: 107, 94, 82;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-border-color: var(--color-accent);
+    --bs-btn-hover-bg: var(--color-text);
+    --bs-btn-hover-border-color: var(--color-text);
+    --bs-btn-active-bg: var(--color-text);
+    --bs-btn-active-border-color: var(--color-text);
+    --bs-btn-border-radius: var(--rounding);
+}
+
+.navbar {
+    --bs-navbar-color: var(--color-text);
+    --bs-navbar-hover-color: var(--color-accent);
+    --bs-navbar-brand-color: var(--color-text);
+    --bs-navbar-brand-hover-color: var(--color-accent);
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-size: var(--font-logo);
+}
+
+.card {
+    --bs-card-bg: var(--color-white);
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+}

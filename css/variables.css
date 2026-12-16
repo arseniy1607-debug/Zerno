@@ -1,0 +1,14 @@
+:root {
+    --color-background: #F8F4EC;
+    --color-text: #2B2118;
+    --color-accent: #B5472A;
+    --color-secondary: #6B5E52;
+    --color-white: #FFFFFF;
+    --color-line: #2B2118;
+
+    --font-heading: "Lora", Georgia, serif;
+    --font-main: "Tinos", "Times New Roman", serif;
+    --font-logo: 32px;
+
+    --rounding: 24px;
+}
